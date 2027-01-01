@@ -1,0 +1,26 @@
+# Python / environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Local private data & runtime state (NEVER commit!)
+data/
+settings.json
+history.json
+memory.json
+schedule.json
+
+# Secrets & keys (NEVER commit!)
+.env
+.env.*
+*api_key*
+*secret*
+*token*
+*.pem
+*.key
+
+# OS
+Thumbs.db
+.DS_Store
